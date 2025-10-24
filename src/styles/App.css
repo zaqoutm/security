@@ -1,0 +1,56 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.nav {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  box-shadow: 0 0 9px rgba(0, 0, 0, 0.08);
+  margin: 21px;
+  border-radius: 5px;
+  border: 1px solid #f2f2f2;
+}
+.nav .nav-left-items {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.nav .login {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.nav .login svg {
+  color: #6e6e6e;
+}
+
+.logged-out,
+.logged-in {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/*  */
+.google-button-container {
+  width: fit-content;
+  margin-inline: auto;
+}
+
+.login-page {
+  padding: 21px;
+  text-align: center;
+}
+
+.about-page {
+  padding: 21px;
+  text-align: center;
+}
+
+.home-page {
+  padding: 21px;
+  text-align: center;
+}

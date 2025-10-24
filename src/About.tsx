@@ -1,3 +1,7 @@
 export default function About() {
-  return <div>About</div>;
+  return (
+    <div className="about-page">
+      <h1>About</h1>
+    </div>
+  );
 }
